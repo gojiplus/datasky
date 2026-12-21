@@ -1,4 +1,4 @@
-# 📊 Dataverse to Bluesky GitHub Action
+# datasky: post a random Dataverse dataset to Bluesky
 
 This GitHub Action:
 1. Pulls datasets from your Harvard Dataverse collection
